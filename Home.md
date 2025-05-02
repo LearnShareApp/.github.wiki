@@ -1,12 +1,23 @@
 # Learn&Share Developer Wiki
 
-Добро пожаловать в документацию проекта Learn&Share!
+Добро пожаловать в документацию проекта **Learn&Share**!
 
-- [Введение и цели](./Introduction)
-- [Установка и запуск](./Getting-Started)
-- [Архитектура](./Architecture)
-- [API-документация](./API)
-- [База данных](./Database)
-- [Аутентификация](./Auth)
-- [Push-уведомления](./Notifications)
-- [Планы и задачи](./Roadmap)
+---
+
+## Разделы
+
+### 📚 Общая информация
+- [Введение и цели](./Introduction.md)
+- [Планы и задачи](./Roadmap.md)
+
+### ⚙️ Установка
+- [Frontend (мобильный)](./Frontend-Mobile.md)
+- [Frontend (веб)](./Frontend-Web.md)
+- [Backend (Go)](./Backend.md)
+
+### 🧱 Архитектура и взаимодействие
+- [Архитектура проекта](./Architecture.md)
+- [API-документация](./API.md)
+- [Работа с базой данных](./Database.md)
+- [Аутентификация](./Auth.md)
+- [Уведомления](./Notifications.md)
